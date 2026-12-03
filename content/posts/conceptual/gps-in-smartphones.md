@@ -4,7 +4,8 @@ date: 2022-08-15T13:38:43+00:00
 draft: false
 ---
 
-Have you ever wondered how the Maps load on your smartphone? You might even know that it is GPS that helps with the navigation and be able to share your coordinates with a friend to meet at a common point. But how does GPS really work? I hope to cover this with some explanation.
+Have you ever wondered how the Maps load on your smartphone? You might even know that it is GPS that helps with the navigation and be able to share your coordinates with a friend to meet at a common point. But how does GPS really work? I hope to cover this page on how GPS works in smartphones, covering satellite signals, GNSS receivers, location positioning, and alternatives such as A-GPS."
+.
 
 ## What is GPS?
 
