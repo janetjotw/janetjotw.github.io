@@ -8,12 +8,6 @@ In the past, you would have created a relational database using the user interfa
 
 In this how-to guide, you will learn how to install and configure a **Python** SDK library called **Boto3**. The Boto3 library will be used to programmatically call the interface of **AWS RDS API** to create and manage a database, which is covered under References.
 
-On this page:
-
-- [Pre-requisites](https://entwineinwords.wordpress.com/2022/08/13/python-boto3-and-aws-rds/#pre-requisites)
-- [Get started](https://entwineinwords.wordpress.com/2022/08/13/python-boto3-and-aws-rds/#get-started)
-- [References](https://entwineinwords.wordpress.com/2022/08/13/python-boto3-and-aws-rds/#references)
-
 ## Pre-requisites
 
 - AWS account
@@ -24,7 +18,7 @@ On this page:
 
 - Boto3
 
-## Get started
+## Install and configure Python and Boto3
 
 1. You must sign in to [AWS](https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Faws.amazon.com%2Fmarketplace%2Fmanagement%2Fsignin%3Fstate%3DhashArgs%2523%26isauthcode%3Dtrue&client_id=arn%3Aaws%3Aiam%3A%3A015428540659%3Auser%2Faws-mp-seller-management-portal&forceMobileApp=0&code_challenge=94KbwxFodkRoNMO83GfM650oX3rM5LaAMd0d3H4AAMU&code_challenge_method=SHA-256) to create an account.
 
@@ -86,6 +80,6 @@ Default output format :
 
 5. The setup is ready. Refer to the *[API Reference](https://entwineinwords.wordpress.com/2022/08/16/interface-reference-for-aws-rds/)* for AWS RDS to run a Python SDK to create and stop the MySQL database.
 
-## References
+## Boto3 and AWS RDS documentation
 
 - Boto3 docs - [quickstart](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/quickstart.html) to install Python and Boto3.
