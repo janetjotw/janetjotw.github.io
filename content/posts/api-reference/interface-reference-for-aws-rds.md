@@ -4,31 +4,37 @@ date: 2022-08-16T08:40:15+00:00
 draft: false
 ---
 
-This Interface Reference for AWS RDS API covers how to create an RDS instance using the Python SDK library Boto3. RDS supports many DB engines, but the examples will focus on the MySQL db. The interface will programmatically invoke an API call to create a MySQL database. The Reference will also cover how to stop the database as you will incur costs if you keep it running. The methods covered here are `create_db_instance` and `stop_db_instance`.
+This Interface Reference for AWS RDS API covers how to create an RDS instance using the Python SDK library Boto3. RDS supports many DB engines, but the examples focus on the MySQL DB. The interface programmatically invokes an API call to create a MySQL database. The Reference covers how to stop the database as you will incur costs if you keep it running. The methods covered here are `create_db_instance` and `stop_db_instance`.
 
-**Get Started**
+## Get Started
 
-**Prerequisites**
+### Prerequisites
 
 - AWS account
 
 - Python 3.7 or later is required
 
-- **Creates** a new DB instance.
-The new DB instance is a RDS DB instance.
+1. **Creates** a new DB instance
+The new DB instance is an RDS DB instance.
 
 ```
 `CreateDBInstance`
 ```
 
-**Request parameters**
+### Request parameters
 
 The *API Reference* covers only a few request parameters. For a detailed list, refer to the *AWS [RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/ProgrammingGuide.html)* docs.
 
-Property name**Type**Required**Description**AllocatedStorage IntegerNoThe amount of storage in gibibytes (GiB) to allocate for the DB instance.
-DBInstanceClassStringYesThe compute and memory capacity of the DB instance, for example db.m5.large.DBInstanceIdentifierStringYesThe DB instance identifierEngineStringYesThe name of the database engine to be used for this instance.MasterUserPasswordStringNoThe password for the master user.MasterUsernameStringNoThe name for the master user.
+| Property name        | Type    | Required | Description                                                                 |
+|----------------------|---------|----------|-----------------------------------------------------------------------------|
+| AllocatedStorage     | Integer | No       | The amount of storage in gibibytes (GiB) to allocate for the DB instance.   |
+| DBInstanceClass      | String  | Yes      | The compute and memory capacity of the DB instance, for example, db.m5.large. |
+| DBInstanceIdentifier | String  | Yes      | The DB instance identifier.                                                 |
+| Engine               | String  | Yes      | The name of the database engine to be used for this instance.               |
+| MasterUserPassword   | String  | No       | The password for the master user.                                           |
+| MasterUsername       | String  | No       | The name for the master user.                                               |
 
-**Example**
+#### Example
 
 Sample code snippet to create an RDS instance for MySQL DB using the Python SDK library boto3.
 
@@ -49,7 +55,7 @@ response = client.create_db_instance(
 print(response)`
 ```
 
-**Response**
+### Response
 
 From the terminal, run the command to see the output. 
 
@@ -57,7 +63,7 @@ From the terminal, run the command to see the output.
 `python3 dbConn.py`
 ```
 
-Confirm that you have configured aws on your terminal as the credentials are stored in the config files. You will get an error if the keys are not saved.
+Confirm that you have configured aws on your terminal, as the credentials are stored in the config files. You will get an error if the keys are not saved.
 
 ![](/images/interface-reference-for-aws-rds/startdb.png)
 
@@ -223,11 +229,13 @@ This is the formatted JSON output retrieved from the terminal.
 `StopDBInstance`
 ```
 
-**Request parameters**
+### Request parameters
 
-Property name**Type**Required**Description**DBInstanceIdentifierStringYesThe DB instance identifier
+| **Property name**    | **Type** | **Required** | **Description**              |
+|----------------------|----------|--------------|------------------------------|
+| DBInstanceIdentifier | String   | Yes          | The DB instance identifier.  |
 
-**Example**
+#### Example
 
 Sample Python SDK for stopping the instance.
 
@@ -242,7 +250,7 @@ response = client.stop_db_instance(
 print(response)`
 ```
 
-**Response**
+### Response
 
 The response shows the parameter `DBInstanceStatus:stopping`. It may take a few minutes before it displays as `stopped`.
 
