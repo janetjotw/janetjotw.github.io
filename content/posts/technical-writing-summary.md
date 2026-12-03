@@ -8,8 +8,7 @@ A Tech Writer and a User Advocate validating the product even before I write abo
 
 My previous work in a startup gave me the potential to immerse myself, innovate and evolve in my roles: Technical docs both hardware and software, API Reference documents including API Use Cases, Zendesk-KB and FAQs, Microservices, working on small software code snippets, Project Manager for the SOC2 compliance, etc. to name a few. Through this page, I aim to provide a summary of my execution of writing tasks and the tools used as a Technical Writer.
 
-## 
-Roles and responsibilities
+## Roles and responsibilities
 
 - Collaborate with the CTO, SVP Customer Success, firmware engineers, developers, product managers to understand the product and architecture. Collect requirements, understand the scope, and obtain information to create writing deliverables.
 
@@ -23,7 +22,7 @@ Roles and responsibilities
 
 ## Tools
 
-Markdown, Asciidoc - Getting Started, Tutorials, and Quick Started Guides
+Markdown, Asciidoc - Getting Started, Tutorials, and Quick-start Guides
 
 Confluence - User Guides, Application Guides, API Use Cases
 
@@ -31,7 +30,7 @@ Microsoft Office 365 - General product and device IoT integration docs
 
 VS Code Editor for integration with GitHub
 
-Swagger, Postman - API documentation, validation and hosting
+Swagger, Postman - API documentation, validation, and hosting
 
 Apollo GraphQL Playground - GraphQL API
 
