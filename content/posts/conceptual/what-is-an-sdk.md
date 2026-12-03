@@ -4,13 +4,7 @@ date: 2025-03-07T22:12:34+00:00
 draft: false
 ---
 
-## On this page
-- [Introduction](https://entwineinwords.wordpress.com/2025/03/07/what-is-an-sdk/#introduction)
-- [API versus SDK](https://entwineinwords.wordpress.com/2025/03/07/what-is-an-sdk/#api-versus-sdk)
-- [How SDKs act as wrappers](https://entwineinwords.wordpress.com/2025/03/07/what-is-an-sdk/#how-sdks-act-as-wrappers)
-- [Conclusion](https://entwineinwords.wordpress.com/2025/03/07/what-is-an-sdk/#conclusion)
-
-## Introduction
+# What is an SDK?
 
 An SDK, short for **Software Development Kit**, is often described as a **wrapper** around a business's **Application Programming Interface** (API) and services, but it's more than a wrapper. It's a complete toolkit that makes it easier for developers to interact directly with a REST or GraphQL endpoint developed for the company's business objectives.  
 
