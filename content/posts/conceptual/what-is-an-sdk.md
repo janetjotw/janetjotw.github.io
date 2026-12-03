@@ -4,7 +4,7 @@ date: 2025-03-07T22:12:34+00:00
 draft: false
 ---
 
-# What is an SDK?
+# What an SDK is
 
 An SDK, short for **Software Development Kit**, is often described as a **wrapper** around a business's **Application Programming Interface** (API) and services, but it's more than a wrapper. It's a complete toolkit that makes it easier for developers to interact directly with a REST or GraphQL endpoint developed for the company's business objectives.  
 
@@ -42,7 +42,7 @@ SDKs often provide a simplified and more user-friendly way to interact with an A
 
 - **Improved consistency:** SDKs often enforce coding standards and best practices, leading to more consistent and reliable code. 
 
-## Conclusion
+## Summary: SDK versus API
 
 An SDK is not just a wrapper, but a comprehensive toolkit that includes libraries, documentation, and other resources to help developers build applications that interact with a business's API and services.
 
